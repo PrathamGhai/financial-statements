@@ -50,6 +50,13 @@ function RootDocument({ children }: { children: React.ReactNode }) {
   </div>
 </header>
         <main className="max-w-4xl mx-auto px-6 py-12">{children}</main>
+        <footer className="border-t border-edge mt-16">
+  <div className="max-w-4xl mx-auto px-6 py-8 text-ink-soft">
+    <p>Kissena Baked Goods Inc., Astoria, Queens, New York</p>
+    <p>© 20X5 Kissena Baked Goods Inc.</p>
+    <p>A fictional company used for accounting examples.</p>
+  </div>
+</footer>
         <TanStackDevtools
           config={{
             position: 'bottom-right',
